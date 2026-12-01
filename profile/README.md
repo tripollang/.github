@@ -1,0 +1,96 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Tripollas/Tripol/main/assets/tripol-emblem.png" width="220" alt="TRIPOL Logo">
+
+# TRIPOL Programming Language
+
+**Simple by design. Native by nature.**
+
+A general-purpose, statically typed programming language built for clarity, native performance and maintainability.
+
+[Website](https://tripollas.github.io/Tripol/) ·
+[Documentation](https://tripollas.github.io/Tripol/docs/) ·
+[Playground](https://tripollas.github.io/Tripol/playground/) ·
+[Downloads](https://github.com/Tripollas/Tripol/releases)
+
+</div>
+
+---
+
+## About TRIPOL
+
+TRIPOL is a free and open-source programming language designed for professional software development.
+
+It combines expressive syntax, static type checking and native compilation, providing a practical foundation for building applications, automation tools, bots, networked services and command-line software.
+
+The project focuses on making software development accessible, efficient and maintainable.
+
+## Design philosophy
+
+- **Simplicity.** Code should be easy to read, write and maintain.
+- **Performance.** Efficient execution and responsible use of system resources.
+- **Reliability.** Static type checking and compile-time validation.
+- **Productivity.** Integrated libraries and development tools.
+- **Accessibility.** Free and open-source technology for everyone.
+
+## A first look
+
+```tripol
+show "Hello, World!"
+```
+
+```tripol
+name = input("What is your name?")
+show "Hello", name
+
+numbers = [10, 20, 30]
+show "Total:", sum(numbers)
+```
+
+## Core technologies
+
+| Technology | Description |
+| :--- | :--- |
+| `tripc` | Compiler and command-line toolchain. |
+| `self` | Self-hosted compiler written in TRIPOL. |
+| `TIR` | Intermediate representation for compiler analysis and optimization. |
+| `native` | Native machine code generation. |
+| `web` | WebAssembly compilation technology. |
+| `async` | Asynchronous execution infrastructure. |
+
+## Applications
+
+TRIPOL is designed for a broad range of software development tasks:
+
+- Automation and scripting.
+- Command-line applications.
+- Networked applications and services.
+- Bots and integrations.
+- Data processing.
+- Native software development.
+
+## Development
+
+TRIPOL is under active development, with continued work on compiler optimization, language design, standard libraries and developer tooling.
+
+The project welcomes technical feedback, bug reports, proposals and contributions from the open-source community.
+
+[Source code](https://github.com/Tripollas/Tripol) ·
+[Report an issue](https://github.com/Tripollas/Tripol/issues) ·
+[Releases](https://github.com/Tripollas/Tripol/releases)
+
+## License
+
+TRIPOL is distributed under the Apache License 2.0.
+
+All language features are available free of charge for personal, educational and commercial use under the terms of the license.
+
+---
+
+<div align="center">
+
+**TRIPOL Programming Language**
+
+Open source. Built for developers.
+
+</div>
