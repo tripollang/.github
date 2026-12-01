@@ -6,7 +6,7 @@
 
 **Simple by design. Native by nature.**
 
-A general-purpose, statically typed programming language built for clarity, native performance and maintainability.
+A programming language for building native applications, automation tools and modern software with clear syntax.
 
 [Website](https://tripollang.github.io/Tripol/) ·
 [Documentation](https://tripollang.github.io/Tripol/docs/) ·
