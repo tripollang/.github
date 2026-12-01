@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Tripollas/Tripol/main/assets/tripol-emblem.png" width="220" alt="TRIPOL Logo">
+<img src="https://raw.githubusercontent.com/tripollang/Tripol/main/assets/tripol-emblem.png" width="220" alt="TRIPOL Logo">
 
 # TRIPOL Programming Language
 
@@ -8,10 +8,10 @@
 
 A general-purpose, statically typed programming language built for clarity, native performance and maintainability.
 
-[Website](https://tripollas.github.io/Tripol/) ·
-[Documentation](https://tripollas.github.io/Tripol/docs/) ·
-[Playground](https://tripollas.github.io/Tripol/playground/) ·
-[Downloads](https://github.com/Tripollas/Tripol/releases)
+[Website](https://tripollang.github.io/Tripol/) ·
+[Documentation](https://tripollang.github.io/Tripol/docs/) ·
+[Playground](https://tripollang.github.io/Tripol/playground/) ·
+[Downloads](https://github.com/tripollang/Tripol/releases)
 
 </div>
 
@@ -75,9 +75,9 @@ TRIPOL is under active development, with continued work on compiler optimization
 
 The project welcomes technical feedback, bug reports, proposals and contributions from the open-source community.
 
-[Source code](https://github.com/Tripollas/Tripol) ·
-[Report an issue](https://github.com/Tripollas/Tripol/issues) ·
-[Releases](https://github.com/Tripollas/Tripol/releases)
+[Source code](https://github.com/tripollang/Tripol) ·
+[Report an issue](https://github.com/tripollang/Tripol/issues) ·
+[Releases](https://github.com/tripollang/Tripol/releases)
 
 ## License
 
