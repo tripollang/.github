@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/tripollang/Tripol/main/assets/tripol-emblem.png" width="220" alt="TRIPOL Logo">
 
-# TRIPOL Programming Language
+# TRIPOL
 
 **Simple by design. Native by nature.**
 
