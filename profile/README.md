@@ -55,7 +55,8 @@ show "Total:", sum(numbers)
 | `self` | Self-hosted compiler written in TRIPOL. |
 | `TIR` | Intermediate representation for compiler analysis and optimization. |
 | `native` | Native machine code generation. |
-| `web` | WebAssembly compilation technology. |
+| WebAssembly | Independent browser compilation and execution. |
+| `tripol.web` | HTTP and HTTPS client library in the v0.31 candidate. |
 | `async` | Asynchronous execution infrastructure. |
 
 ## Applications
@@ -70,6 +71,8 @@ TRIPOL is designed for a broad range of software development tasks:
 - Native software development.
 
 ## Development
+
+TRIPOL v0.30.0 remains the public release. The v0.31 candidate includes the self-hosted toolchain, the unified HTTP and HTTPS library and development distributions for Windows and Linux. [Candidate notes](https://github.com/tripollang/Tripol/blob/main/docs/release-v031.md)
 
 TRIPOL is under active development, with continued work on compiler optimization, language design, standard libraries and developer tooling.
 
